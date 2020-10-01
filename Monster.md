@@ -6,7 +6,7 @@ Die Typen bestimmen die Stärken, Schwächen, Immunitäten und Resistenzen jedes
 Jedes Monster bekommt beim finden ein zufälliges Wesen.
 Je nach Wesen lässt sich ein Monster unterschiedlich einfach zähmen. Das Wesen hat auch auswirkungen auf den Ablauf des Zähm prozesses. Das Wesen des Monsters wird anhand folgender Parameter vergeben:
   - Lvl differenz (Spieler spezifisches Freundschaftslevel zu dem des Monsters)
-  - Zufällig ausgewählt <br>
+  - Zufällig ausgewählt
 
 Folgende Wesen kann ein Monster besitzen:
   - **Verspielt**: Das Monster möchte bespaßt werden und hasst langeweile. Geringe chance nach dem Kampf ein seltenes Item zu finden
