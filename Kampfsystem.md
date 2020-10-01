@@ -15,6 +15,7 @@
 * **Wesen** - Je nachdem welches Wesen ein Monster besitzt, kann es einen Status besitzen, welcher den Kampf beeinflusst.
 * **Erfahrung** - Ein Monster bekommt Erfahrung nachdem es an einen Kampf teilgenommen hat welcher gewonnen wurde und kann so im Level aufsteigen.
 * **Fallen** - Um ein Monster zu fangen ist eine Falle nötig.
+* **Schadensberechnung** - Die Schadensberechnung ist abhängig von den Statuswerten und den Stärken der Attacken
 
 
 
