@@ -8,12 +8,12 @@ Je nach Wesen lässt sich ein Monster unterschiedlich einfach zähmen. Das Wesen
   - Lvl differenz (Spieler spezifisches Freundschaftslevel zu dem des Monsters)
   - Zufällig ausgewählt <br>
 Folgende Wesen kann ein Monster besitzen:
-  - Verspielt: Das Monster möchte bespaßt werden und hasst langeweile. Geringe chance nach dem Kampf ein seltenes Item zu finden
-  - Faul: Das Monster liegt am liebsten in der Sonne und schläft. Es liebt streichel einheiten, hasst es aber wenn es Dinge tun muss. Es gibt eine geringe Chance das das Monster während des Kampfes einschläft und sich heilt. 
-  - Gefrässig: Das Monster liebt zu essen. Aber achtung! Über füttere es nicht, dann wird es langsamer und hat weniger Ausdauer. Attacken könnnen dann nicht mehr so oft ausgeführt werden. Im schlimmsten Fall werden Attacken nur alle 2 Runden ausgeführt. Dafür bekommt das Monster erhöhte Lebenspunkte. Folgende Gefräßiges Monster nach dem Zähmen: Überfressen: (leichte vor und nachteile), Normal (keine vor und nachteile), Adipös (volle Vor und Nachteile).
-  - Wütend: Das Monster kann nur durch einen Kampf geschwächt werden und gefangen werden. Dafür machen all seine Attacken im Kampf leicht erhöhten Schaden.
-  - Angriffslustig: Das Monster hat eine Chance im Kampf 2mal pro Runde anzugreifen.
-  - Ängstlich: Das Monster bekommt Angst im Kampf und versucht zu fliehen. Ein fangen mittels Kampf ist bei diesem Monster unmöglich. Im Kampf hat es eine erhöhte Chance attacken auszuweichen.
+  - **Verspielt**: Das Monster möchte bespaßt werden und hasst langeweile. Geringe chance nach dem Kampf ein seltenes Item zu finden
+  - **Faul**: Das Monster liegt am liebsten in der Sonne und schläft. Es liebt streichel einheiten, hasst es aber wenn es Dinge tun muss. Es gibt eine geringe Chance das das Monster während des Kampfes einschläft und sich heilt. 
+  - **Gefrässig**: Das Monster liebt zu essen. Aber achtung! Über füttere es nicht, dann wird es langsamer und hat weniger Ausdauer. Attacken könnnen dann nicht mehr so oft ausgeführt werden. Im schlimmsten Fall werden Attacken nur alle 2 Runden ausgeführt. Dafür bekommt das Monster erhöhte Lebenspunkte. Folgende Gefräßiges Monster nach dem Zähmen: Überfressen: (leichte vor und nachteile), Normal (keine vor und nachteile), Adipös (volle Vor und Nachteile).
+  - **Wütend**: Das Monster kann nur durch einen Kampf geschwächt werden und gefangen werden. Dafür machen all seine Attacken im Kampf leicht erhöhten Schaden.
+  - **Angriffslustig**: Das Monster hat eine Chance im Kampf 2mal pro Runde anzugreifen.
+  - **Ängstlich**: Das Monster bekommt Angst im Kampf und versucht zu fliehen. Ein fangen mittels Kampf ist bei diesem Monster unmöglich. Im Kampf hat es eine erhöhte Chance attacken auszuweichen.
 * **Lebenspunkte**: Die Lebenspunkte spiegeln den Gesundheitszustand eines Monsters wieder. Fallen die Lebenspunkte auf Null, ist das Monster besiegt. Das Monster kann an gewissen Punkten im Spiel wiederbelebt werden.
 * **Schwächen**: Jedes Monster besitzt eine Schwäche gegenüber Typen und Attacken.
 * **Immunitäten**: Jedes Monster besitzt eine Immunität gegenüber Typen und Attacken, dies kann einen Auswirkungslosen zug oder einen positiven Effekt für das Monster zu folge haben.
