@@ -1,0 +1,1 @@
+Hier wird das Grundkonzept von littleBeasts dokumentiert.
