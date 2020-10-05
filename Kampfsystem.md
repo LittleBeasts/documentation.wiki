@@ -6,7 +6,7 @@
 * **Attacken** - Jedes Monster besitzt 4 Attacken oder Statusattacken welche im Level steigen können, je öfter es diese einsetzt. Beim Fangen können Attacken ein Level zwischen 1 und 3 aufweisen. Das die Attacke Level 1 ist hat eine Wahrscheinlichkeit von 60%, Level 2 30% und Level 3 10%. Das Maximallevel ist 10.
 
 ## Kämpfen
-* **Typen** - legen Schwächen, Resistenzen und eventuell Immunitäten fest.
+* **Typen** - legen Schwächen, Resistenzen fest.
 * **Schwächen** - wenn ein Monster von einer Attacke getroffen wird, gegen die es schwach ist macht die Attacke doppelten(?) Schaden.
 * **Resistenzen** - wenn ein Monster von einer Attacke getroffen wird, gegen die es resistent ist macht die Attacke halben(?) Schaden.
 * **Immunitäten** - wenn ein Monster von einer Attacke getroffen wird, gegen die es immun ist macht die Attacke keinen(?) Schaden.
