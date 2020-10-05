@@ -1,7 +1,7 @@
 Monster haben folgende Eigenschaften:
 * **Typen**: <br>
 Je nach Setting erarbteiten! bsp.: Feuer, Wasser, Flug | Dämonisch, Mensch, Elf, | Rouge, Warrior, Archer, Shadow, Nightblade
-Die Typen bestimmen die Stärken, Schwächen, Immunitäten und Resistenzen jedes Monsters
+Die Typen bestimmen die Stärken, Schwächen und Resistenzen jedes Monsters
 * **Wesen**: <br>
 Jedes Monster bekommt beim finden ein zufälliges Wesen.
 Je nach Wesen lässt sich ein Monster unterschiedlich einfach zähmen. Das Wesen hat auch auswirkungen auf den Ablauf des Zähm prozesses. Das Wesen des Monsters wird anhand folgender Parameter vergeben:
