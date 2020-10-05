@@ -9,7 +9,6 @@
 * **Typen** - legen Schwächen, Resistenzen fest.
 * **Schwächen** - wenn ein Monster von einer Attacke getroffen wird, gegen die es schwach ist macht die Attacke doppelten(?) Schaden.
 * **Resistenzen** - wenn ein Monster von einer Attacke getroffen wird, gegen die es resistent ist macht die Attacke halben(?) Schaden.
-* **Immunitäten** - wenn ein Monster von einer Attacke getroffen wird, gegen die es immun ist macht die Attacke keinen(?) Schaden.
 * **Lebenspunkte** - wenn die Lebenspunkte auf 0 fallen gilt das Monster als besiegt.
 * **Fangen** - Monster können gefangen werden, je weniger Lebenspunkte sie haben desto einfacher sind sie zu fangen.
 * **Wesen** - Je nachdem welches Wesen ein Monster besitzt, kann es einen Status besitzen, welcher den Kampf beeinflusst.
