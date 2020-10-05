@@ -23,7 +23,6 @@
 * **Zähmpunkte** - Ein Monster kann durch freundliche Aktionen (streicheln, spielen...) gezähmt werden. Dies stellt die Alternative zum fangen dar.
 * **Herkunft** - Je nach Herkunft des Charakters sind bestimmte Monster einfacher zu zähmen, andere jedoch schwerer.
 * **Zähmen** - Monster können während des Zähmens weiterhin angreifen, je mehr Zähmpunkte das Monster hat, desto weniger Schaden verursacht es jedoch. Beim Zähmen wird der Erfolg vom Wesen des Monsters bestimmt. Andere Wesen erfordern andere Zähmaktivitäten (streicheln, spielen...). Sollten die Zähmpunkte gefüllt werden folgt dir das Monster.
-* **Erfahrung** - Ein Monster bekommt Erfahrung wenn es an einem Kampf beteiligt war bei dem ein Monster gezähmt wurde.
 * **Halsbänder** - Monster können nur gezähmt werden, wenn der Spieler Halsbänder im Inventar hat. Ein Halsband wird automatisch verbraucht wenn man ein Monster zähmt.
 
 
