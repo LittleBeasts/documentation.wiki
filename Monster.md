@@ -16,7 +16,6 @@ Folgende Wesen kann ein Monster besitzen:
   - **Ängstlich**: Das Monster bekommt Angst im Kampf und versucht zu fliehen. Ein fangen mittels Kampf ist bei diesem Monster unmöglich. Im Kampf hat es eine erhöhte Chance attacken auszuweichen.
 * **Lebenspunkte**: Die Lebenspunkte spiegeln den Gesundheitszustand eines Monsters wieder. Fallen die Lebenspunkte auf Null, ist das Monster besiegt. Das Monster kann an gewissen Punkten im Spiel wiederbelebt werden.
 * **Schwächen**: Jedes Monster besitzt eine Schwäche gegenüber Typen und Attacken.
-* **Immunitäten**: Jedes Monster besitzt eine Immunität gegenüber Typen und Attacken, dies kann einen Auswirkungslosen zug oder einen positiven Effekt für das Monster zu folge haben.
 * **Resistenzen**: Das Monster besitzt einen erhöhten Wiederstandswert gegenüber gewissen Attacken.
 * **Level**: Jedes Monster hat ein Lvl. Anhand des Lvls werden die Lebens und Schadenspunkte skaliert.
 * **Freundschaftslvl**: Das Freundschaftslevel des Monsters ist nur während des 1. Kampfes zum fangen relevant. Je kleiner die Differenz zwischen Freundschaftslvl des Monsters und deinem eigenen, desto einfacher lässt es sich zähmen.
