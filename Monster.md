@@ -16,15 +16,15 @@ Folgende Wesen kann ein Monster besitzen:
   - **Ängstlich**: Das Monster bekommt Angst im Kampf und versucht zu fliehen. Ein fangen mittels Kampf ist bei diesem Monster unmöglich. Im Kampf hat es eine erhöhte Chance attacken auszuweichen.
 * **Lebenspunkte**: Die Lebenspunkte spiegeln den Gesundheitszustand eines Monsters wieder. Fallen die Lebenspunkte auf Null, ist das Monster besiegt. Das Monster kann an gewissen Punkten im Spiel wiederbelebt werden.
 * **Schwächen**: Jedes Monster besitzt eine Schwäche gegenüber Typen und Attacken.
-* **Resistenzen**: Das Monster besitzt einen erhöhten Wiederstandswert gegenüber gewissen Attacken.
+* **Resistenzen**: Das Monster besitzt einen erhöhten Widerstandswert gegenüber gewissen Attacken.
 * **Level**: Jedes Monster hat ein Lvl. Anhand des Lvls werden die Lebens und Schadenspunkte skaliert.
 * **Freundschaftslvl**: Das Freundschaftslevel des Monsters ist nur während des 1. Kampfes zum fangen relevant. Je kleiner die Differenz zwischen Freundschaftslvl des Monsters und deinem eigenen, desto einfacher lässt es sich zähmen.
 * **Entwicklung**: Jedes Monster besitzt eine Entwicklung. Diese Entwicklung wird ab einem bestimmten lvl automatisch durchgeführt. Entwickelte Monster können sich nicht mehr entwickeln. Die Entwicklung eines Monsters kann im Spiel nicht gefangen werden.
-* **Attacken**: Jedes Monster hat 4 Attacken. Jede Attacke kann durch Einsatz im Kampf verbessert werden. Jede Attacke eines Monsters besitzt ein LVL, dieses LVL kann durch einsetzen der Attacke im Kampf mit XP erhöht werden. Jede Monster Art hat 4 Zufällig ausgewählte Attacken der Monsterklasse, welche mit einem Zufällig lvl versehen sind, allerdings nie höher als lvl 3( lvl1: 60%, lvl2: 30%, lvl3: 10%). Das höchste Lvl jeder Attacke ist 10. Bei lvl können Sondereffekte Auftreten. Jede Monsterklasse besitzt 7 Attacken, davon sind mindestens 1 eine Angriffsattacke und mindestens eine ein Buff (Statusverändernt).
+* **Attacken**: Jedes Monster hat 4 Attacken. Jede Attacke kann durch Einsatz im Kampf verbessert werden. Jede Attacke eines Monsters besitzt ein LVL, dieses LVL kann durch einsetzen der Attacke im Kampf mit XP erhöht werden. Jede Monster Art hat 4 Zufällig ausgewählte Attacken der Monsterklasse, welche mit einem Zufällig lvl versehen sind, allerdings nie höher als lvl 3( lvl1: 60%, lvl2: 30%, lvl3: 10%). Das höchste Lvl jeder Attacke ist 10. Bei lvl 10 können Sondereffekte Auftreten. Jede Monsterklasse besitzt 7 Attacken, davon sind mindestens 1 eine Angriffsattacke und mindestens eine ein Buff (Statusverändernt).
 * **Statuswerte**:
   - Freundschaftspunkte
   - Lebenspunkte
-  - Geschwindigkeit: Bestimmt wer als erstes Angreifen darf
+  - Geschwindigkeit: Bestimmt wer als erstes angreifen bzw. ausweichen darf
   - Ausdauer: bestimmt wie oft Attacken insgesamt eingesetzt werden können
   - Angriff: Wird auf Schaden der Attacken addiert
   - Verteidung: Wird von dem Schaden der Gegnerattacke abgezogen.
