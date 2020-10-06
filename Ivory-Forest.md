@@ -22,7 +22,7 @@ As you wake up, you‘re covered in slime. You‘re trying to stand up and all y
 ![Inspiration for City of Yrr‘Lyeh](https://vignette.wikia.nocookie.net/lovecraft/images/4/46/D7E143E6-B6A4-4C1A-9C58-83C18B28FEAA.jpeg/revision/latest?cb=20200718165027)
 
 # Vh‘yrr‘kll
-Vh‘yrr‘kll or the hunter of souls is a huge monster which lives from the unimaginable suffering of haunted souls. He hunt‘s these souls not only for live essence but also for fun. He gains it‘s strength from the pain and suffering the souls have to go through while in his captivity. He has a head like a huge deer, but the rest of him almost seems human like. Out of his chest are growing roots which wrap around his arms and schoulders. But on instead of something like a beard he has little tentacles growing alongside of his neck.
+Vh‘yrr‘kll or the hunter of souls is a huge monster which lives from the unimaginable suffering of haunted souls. He hunt‘s these souls not only for live essence but also for fun. He gains it‘s strength from the pain and suffering the souls have to go through while in his captivity. He has a head like a huge deer, but the rest of him almost seems human like. Out of his chest are growing roots which wrap around his arms and schoulders. But on instead of something like a beard he has little tentacles growing alongside of his neck. <br>
 ![Inspiration for Vh‘yrr‘kll](https://pbs.twimg.com/profile_images/1143226830264123392/yYphmac8_400x400.jpg)
 
 # The inhabitants of the City of Yrr’Lyeh
