@@ -1,3 +1,5 @@
-* [The World](https://github.com/LittleBeasts/documentation/wiki/The-World-of-littleBeasts)
-* [Kampfsystem](https://github.com/LittleBeasts/documentation/wiki/Kampfsystem)
-* [Monster](https://github.com/LittleBeasts/documentation/wiki/Monster)
+* [Basic Concepts](https://github.com/LittleBeasts/documentation/wiki/Basic-Concepts)
+  * [The World](https://github.com/LittleBeasts/documentation/wiki/The-World-of-littleBeasts)
+    *[Ivory Forest](https://github.com/LittleBeasts/documentation/wiki/Ivory-Forest)
+  * [Kampfsystem](https://github.com/LittleBeasts/documentation/wiki/Kampfsystem)
+  * [Monster](https://github.com/LittleBeasts/documentation/wiki/Monster)
