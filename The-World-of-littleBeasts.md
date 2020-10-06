@@ -12,7 +12,8 @@ To the north there is Dunwich. It lies in the great planes. Here heards of littl
 	
 In the east lie the Arkham Mountains. This treacherous region has evil rumours surrounding it, which seem even stranger than the littleBeasts. People have been lost and even the littleBeasts seem to be cautios of these parts.
 
-In the south there is the Ivory Forest. Here the most dangerous littleBeasts have formed packs which attack unsuspecting people and even other littleBeasts. But something lurks inside this unpenetrable thicket.
+In the south there is the [Ivory Forest](https://github.com/LittleBeasts/documentation/wiki/Ivory-Forest). Here the most dangerous littleBeasts have formed packs which attack unsuspecting people and even other littleBeasts. But something lurks inside this unpenetrable thicket.
+
 
 Some of the meteor dust has settled to form small droplets, which can be used to control the littleBeasts. These droplets can be found in the wilderness and are sometimes traded. But be aware that the use of them can make you loose your mind.
 
