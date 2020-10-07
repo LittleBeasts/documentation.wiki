@@ -6,7 +6,7 @@ Now these littleBeasts are no rumours anymore, they roam the cities and regions 
 Your dog/cat is the last existing animal and your trusted companion. With it by your side you try to tame the littleBeasts and fight against the dangers in the wild and cities. You seem to have a special knack to interact with the littleBeasts and you companion is always of good help.
 
 Around Arkham there are four distinct regions with their own dangers:
-To the west there are the vast marshlands with the habour city Insmouth. Here the dangers are the muddy paths and the littleBeasts inhabiting them. The city itself also holds its mystery. What are the people of Insmouth using the littleBeasts for?
+To the west there are the vast [marshlands] (https://github.com/LittleBeasts/documentation/wiki/The-Marshlands)with the habour city Insmouth. Here the dangers are the muddy paths and the littleBeasts inhabiting them. The city itself also holds its mystery. What are the people of Insmouth using the littleBeasts for?
 
 To the north there is [Dunwich](https://github.com/LittleBeasts/documentation/wiki/Dunwich). It lies in the great planes. Here heards of littleBeasts have formed and some have even been tamed by a new breed of Cowboys.
 	
