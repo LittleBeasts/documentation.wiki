@@ -9,4 +9,7 @@ Even when you find your way through the marshlands you will not be greeted kindl
 ## The Ocean
 People tell of the strange color the water has around Innsmouth and how they claim to have seen people, who walked right into it, only to come out hours later. What is true about the roumors and why will no one talk about the things that are happening in Innsmouth. It seems like something is in the water, just waiting to get out. 
 
+## The Ocean Floor
+Under the sea there are littleBeasts, which adapted quickly to the oceans, but they are not the only thing in these depths. When the full moon shines the Children of Dagon arise from the depths to claim what is theirs and the people of Innsmouth are willing to give it.
+
 
