@@ -8,7 +8,7 @@ Your dog/cat is the last existing animal and your trusted companion. With it by 
 Around Arkham there are four distinct regions with their own dangers:
 To the west there are the vast marshlands with the habour city Insmouth. Here the dangers are the muddy paths and the littleBeasts inhabiting them. The city itself also holds its mystery. What are the people of Insmouth using the littleBeasts for?
 
-To the north there is Dunwich. It lies in the great planes. Here heards of littleBeasts have formed and some have even been tamed by a new breed of Cowboys.
+To the north there is [Dunwich](https://github.com/LittleBeasts/documentation/wiki/Dunwich). It lies in the great planes. Here heards of littleBeasts have formed and some have even been tamed by a new breed of Cowboys.
 	
 In the east lie the Arkham Mountains. This treacherous region has evil rumours surrounding it, which seem even stranger than the littleBeasts. People have been lost and even the littleBeasts seem to be cautios of these parts.
 
