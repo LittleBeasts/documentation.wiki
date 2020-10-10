@@ -10,7 +10,7 @@ To the west there are the vast [marshlands](https://github.com/LittleBeasts/docu
 
 To the north there is [Dunwich](https://github.com/LittleBeasts/documentation/wiki/Dunwich). It lies in the great planes. Here heards of littleBeasts have formed and some have even been tamed by a new breed of Cowboys.
 	
-In the east lie the Arkham Mountains. This treacherous region has evil rumours surrounding it, which seem even stranger than the littleBeasts. People have been lost and even the littleBeasts seem to be cautios of these parts.
+In the east lie the [Miscatonik Mountains](https://github.com/LittleBeasts/documentation/wiki/Miskatonic-Mountains). This treacherous region has evil rumours surrounding it, which seem even stranger than the littleBeasts. People have been lost and even the littleBeasts seem to be cautios of these parts.
 
 In the south there is the [Ivory Forest](https://github.com/LittleBeasts/documentation/wiki/Ivory-Forest). Here the most dangerous littleBeasts have formed packs which attack unsuspecting people and even other littleBeasts. But something lurks inside this unpenetrable thicket.
 
