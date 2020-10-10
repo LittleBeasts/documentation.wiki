@@ -1,4 +1,4 @@
-It has been 6 months now, since the meteorite fell down to earth. No one saw it comming, but every one saw the green flash when it hit Arkham City.
+It has been 6 months now, since the meteorite fell down to earth. No one saw it comming, but every one saw the green flash when it hit [Arkham City](https://github.com/LittleBeasts/documentation/wiki/Arkham-City).
 The city centre was destroyed and the dust cloud rising from the impact enveloped the whole world. Since then nothing has been the same. 
 First all the animals vanished, then first whispers and then roumors started whem people claimed, they saw strange beasts in the wilderness surounding Arkham City. 
 Now these littleBeasts are no rumours anymore, they roam the cities and regions surrounding it. Some seem peaceful, but others are vicious and a danger to people. Some stated interacting with the littleBeasts and even had succes taming them, others try to hunt them and catch them. 
