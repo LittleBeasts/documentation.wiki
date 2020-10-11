@@ -7,3 +7,4 @@
     * [Miscatonik Mountains](https://github.com/LittleBeasts/documentation/wiki/Miskatonic-Mountains)
   * [Battle System](https://github.com/LittleBeasts/documentation/wiki/Battle-System)
   * [Beasts](https://github.com/LittleBeasts/documentation/wiki/Beasts)
+  * [Antagonists](https://github.com/LittleBeasts/documentation/wiki/Antagonists)
