@@ -5,5 +5,5 @@
     * [Dunwich](https://github.com/LittleBeasts/documentation/wiki/Dunwich)
     * [The Marshlands](https://github.com/LittleBeasts/documentation/wiki/The-Marshlands)
     * [Miscatonik Mountains](https://github.com/LittleBeasts/documentation/wiki/Miskatonic-Mountains)
-  * [Kampfsystem](https://github.com/LittleBeasts/documentation/wiki/Kampfsystem)
+  * [Battle System](https://github.com/LittleBeasts/documentation/wiki/Kampfsystem)
   * [Monster](https://github.com/LittleBeasts/documentation/wiki/Monster)
