@@ -1,29 +1,27 @@
-# Kampfsystem
+## General
+* **Friendship level** - The character has a friendship level which will be raisesby a small amount through catching and a large amount when the littleBeast is tamed. The level difference is an indication on how difficult it is to tame a beast. When the discrapancy is larger it is harder to fill the friendship meter.
+* **Team** - The character has a team of beasts. They can carry these beasts with them at all times and can integrate them into their battles.
+* **Attacks** - Every beasts posseses four attacks or status-attacks which can rise in their level with usage. At the time of catchin or taming the attacks can have a level between one and three. For an attack to have level 1 their is a probability of 60%, level 2 has 30% and level 3 10%. The maximum level is ten.
 
-## Allgemein
-* **Freundschaftslevel** - Der Charakter besitzt ein Freundschaftslevel welches sich durch erfolgreiches fangen ein bisschen und durch zähmen deutlich erhöht. Die Leveldifferenz gibt an wie schwierig ein Monster zu zähmen ist. Je größer der Unterschied desto schwerer ist es die Freundschaftsanzeige zu füllen.
-* **Team** - Der Charakter hat ein Team aus Monstern. Er kann diese Monster jederzeit bei sich tragen und mit ihnen Kämpfen und interagieren.
-* **Attacken** - Jedes Monster besitzt 4 Attacken oder Statusattacken welche im Level steigen können, je öfter es diese einsetzt. Beim Fangen können Attacken ein Level zwischen 1 und 3 aufweisen. Das die Attacke Level 1 ist hat eine Wahrscheinlichkeit von 60%, Level 2 30% und Level 3 10%. Das Maximallevel ist 10.
-
-## Kämpfen
-* **Typen** - legen Schwächen, Resistenzen fest.
-* **Schwächen** - wenn ein Monster von einer Attacke getroffen wird, gegen die es schwach ist macht die Attacke doppelten(?) Schaden.
-* **Resistenzen** - wenn ein Monster von einer Attacke getroffen wird, gegen die es resistent ist macht die Attacke halben(?) Schaden.
-* **Lebenspunkte** - wenn die Lebenspunkte auf 0 fallen gilt das Monster als besiegt.
-* **Fangen** - Monster können gefangen werden, je weniger Lebenspunkte sie haben desto einfacher sind sie zu fangen.
-* **Wesen** - Je nachdem welches Wesen ein Monster besitzt, kann es einen Status besitzen, welcher den Kampf beeinflusst.
-* **Erfahrung** - Ein Monster bekommt Erfahrung nachdem es an einen Kampf teilgenommen hat welcher gewonnen wurde und kann so im Level aufsteigen.
-* Der Charakter kann unterstützende Tätigkeiten ausführen und in den Kampf eingreifen.
-* **Fallen** - Um ein Monster zu fangen ist eine Falle nötig.
-* **Schadensberechnung** - Die Schadensberechnung ist abhängig von den Statuswerten und den Stärken der Attacken
+## Battles
+* **Types** - determines resistances and weaknesses
+* **Weaknesses** - when a beast is hit by an attack it is weak against the damage will be doubled
+* **Resistances** - when a beast is hit by an attack it has resistance against the damage will be halved
+* **Hit points** - when the hit points fall to 0 the beast is knocked out
+* **Catching** - beasts can be cought, the lower their HP are, the easier they are to catch
+* **Nature** - the nature of a beast can affect it's abilities in combat
+* **Experience** - a beast receives exp for successful battles
+* The character can execute actions in battles
+* **Traps** - traps are needed to catch beasts
+* **Damage calculations** - damage will be calculated from the different stats of the beasts and the character
 
 
 
-# Zähmen
-* **Zähmpunkte** - Ein Monster kann durch freundliche Aktionen (streicheln, spielen...) gezähmt werden. Dies stellt die Alternative zum fangen dar.
-* **Herkunft** - Je nach Herkunft des Charakters sind bestimmte Monster einfacher zu zähmen, andere jedoch schwerer.
-* **Zähmen** - Monster können während des Zähmens weiterhin angreifen, je mehr Zähmpunkte das Monster hat, desto weniger Schaden verursacht es jedoch. Beim Zähmen wird der Erfolg vom Wesen des Monsters bestimmt. Andere Wesen erfordern andere Zähmaktivitäten (streicheln, spielen...). Sollten die Zähmpunkte gefüllt werden folgt dir das Monster.
-* **Halsbänder** - Monster können nur gezähmt werden, wenn der Spieler Halsbänder im Inventar hat. Ein Halsband wird automatisch verbraucht wenn man ein Monster zähmt.
+# Taming
+* **Tame points** - a beast can be tamed through friendly actions (e.g. petting, playing). This is an alternative to catching a beast
+* **Origin** - depending on the origin of the character some beasts will be easier to tame while other can be more challanging.
+* **Tame** - during the process of taming a beast can continue to attack, but damage will be reduced with rising tame points. The nature of the beast will be a factor in determening success. Different natured beasts will need other activities to tame it. When the tame points are at maximimum the beast is tamed at will follow the character.
+* **Collar** - the beasts can only be tamed, wenn the player has a collar in their inventory. A collor will be used automatically when a beast is being tamed.
 
 
 
