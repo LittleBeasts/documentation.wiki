@@ -17,7 +17,7 @@
 
 
 
-# Taming
+## Taming
 * **Tame points** - a beast can be tamed through friendly actions (e.g. petting, playing). This is an alternative to catching a beast
 * **Origin** - depending on the origin of the character some beasts will be easier to tame while other can be more challanging.
 * **Tame** - during the process of taming a beast can continue to attack, but damage will be reduced with rising tame points. The nature of the beast will be a factor in determening success. Different natured beasts will need other activities to tame it. When the tame points are at maximimum the beast is tamed at will follow the character.
