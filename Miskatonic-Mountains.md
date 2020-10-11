@@ -6,7 +6,7 @@ In the mountains to the west strange things are happening. As of recently people
 The police of Arkham did not investigate these claims, they are streched thin as it is and don't find the hear say they are provided with as sufficent evindence to open a case. But as of now, no one tries to get into the mountains anymore and even the littleBeasts are scarce in this region.
 
 ## Mi-Go
-But the rumours won't just go away and people a desciption of the flying things hardens as more and more people talk about them.
+But the rumours won't just go away and a desrciption of the flying things hardens as more and more people talk about them.
 
 ![Mi-Go](https://vignette.wikia.nocookie.net/aliens/images/1/11/Mi_go_by_xiven.jpg/revision/latest?cb=20171219210351)
 
