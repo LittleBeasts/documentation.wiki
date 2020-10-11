@@ -1,5 +1,5 @@
 ## The Pass
-In the mountains to the west strange things are happening. As of recently people who try to travel along the Miskatonic pass are not arriving at their destination and people clain to have seen strange 'birds' flying around the mountain tops. But no one who has seen these flying beings has enough sanity left in him/her to accurately decribe what they have seen.
+In the mountains to the west strange things are happening. As of recently people who try to travel along the Miskatonic pass are not arriving at their destination and people clain to have seen strange 'birds' flying around the mountain tops. But no one who has seen these flying beings has enough sanity left in him/her to accurately describe what they have seen.
 
 ![Mountain top](https://i.pinimg.com/originals/3a/96/3b/3a963bf04596556b108184001d5d59a6.jpg)
 
