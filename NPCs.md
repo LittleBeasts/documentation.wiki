@@ -3,7 +3,9 @@
 Professor Weintraub: He is the one eminent authority in the field of astro physics. With his help one of the largest telescopes was build in the Miskatonic Mountains with which the far away planets came a lot closer to earth. People went so fas as to say that this telescope was the reason the meteor just appeared out of nowhere. Professor Weintraub is an old man, far beyond his seventies who loves to guide students to their academic success and has always an open ear and open mind for the ideas of his students.
 ## Flea Market
 Loise: She is the one who organises the flea market, when you have a wish for an asset she will find it for you and she always know what price to ask. She is a young dark skinned women who has a firm grip on the inner workings of Arkhams undergound. What makes her most valueable is her connection to Agent Strongarm for whom she has admiration an respect, which seems to go both ways. 
-## Stinky Pete: Pete is the one face everyone knows. He is always at the wrong place at the wrong time but has all the luck one person needs to survive. He is a homeless veteran who has seen his fair share of violence in his younger years. Now you hardly know, when he is talking nonsense and when he is telling something important. 
+
+## Lincoln Park
+Stinky Pete: Pete is the one face everyone knows. He is always at the wrong place at the wrong time but has all the luck one person needs to survive. He is a homeless veteran who has seen his fair share of violence in his younger years. Now you hardly know, when he is talking nonsense and when he is telling something important. 
 ## Antiquariate
 Mr. Paulsen: Mr. Paulsen knows what students look for in their research, he can find you any book on any topic, as long as you're willing to pay a price. In his possesion, besides books, also reside a lot of stange artifacts.
 
@@ -19,4 +21,5 @@ At the lighthouse lives a particular women, a reporter as they say, but why she 
 # Arkham Mountains
 ## The Mountain Rangers
 Officer Jim Bardoc: He is the type of lawenforcement you don't want to meet in a dark alley. He has no time to waste and in his opinion everyone around his is a timewaster. But nontheless he tries to find the reason to why so many people have gone missing around and on the mountains.
+
 Sergent Jim Bardoc Jr.: As the father so the son, but when it comes to appearance and attitude Junior is still lacking the authoroty his father posses. 
