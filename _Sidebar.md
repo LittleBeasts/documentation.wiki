@@ -11,8 +11,8 @@
   * [NPCs](https://github.com/LittleBeasts/documentation/wiki/NPCs)
 * [Data Structure]
   * [Map]
-    *[Tile]
+     *[Tile]
   * [Charakter]
-    * [Protagonist]
-    * [littleBeasts]
-    * [NPCs]
+     * [Protagonist]
+     * [littleBeasts]
+     * [NPCs]
