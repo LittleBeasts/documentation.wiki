@@ -23,3 +23,10 @@ At the lighthouse lives a particular women, a reporter as they say, but why she 
 Officer Jim Bardoc: He is the type of lawenforcement you don't want to meet in a dark alley. He has no time to waste and in his opinion everyone around his is a timewaster. But nontheless he tries to find the reason to why so many people have gone missing around and on the mountains.
 
 Sergent Jim Bardoc Jr.: As the father so the son, but when it comes to appearance and attitude Junior is still lacking the authoroty his father posses. 
+
+# Ivory Forest
+## Vhyll'Resh
+Vahja: Although the Vhyll'Resh are not the friendliest creatures, there are some friendly ones aswell. Vhaja is one of the rare friendly Vhyll'Resh. She knows the forest like no other and guides you through it if you're willing to help her out with her own Problems. Before Vhaja became a Vhyll'Resh she was a beautiful and nice lady who fell victim of a tragic love story. Having her as a friend could be quite helpfull.
+
+## Yrr'Lyeh
+Quinn Wilson: Quinn Willson is the brother of Ivory Forests Antagonist. They don't like each other at all. Quinn Willson can be found in the city of Yrr'Lyeh. Although Yrr'Lyeh is primarly inhabited by the color and Vhidruxrr sometimes humans get lost and enter the city. He is in Yrr'Lyeh for a long time now which drove him crazy. He loves the sounds of the tortured souls and even likes to be tortured aswell. Most of the time he speaks in a not understandable wave of mumbling sillables but sometimes he's able to express words and complete sentences. In Yrr'Lyeh he'll be your point to go if you need anything that Yrr'Lyeh can offer. Even a little torture treatment.
