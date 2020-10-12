@@ -24,9 +24,18 @@ Officer Jim Bardoc: He is the type of lawenforcement you don't want to meet in a
 
 Sergent Jim Bardoc Jr.: As the father so the son, but when it comes to appearance and attitude Junior is still lacking the authoroty his father posses. 
 
+## Old Yarnam
+Marie Jane: She is a young girl that came to Old Yarnam with her farther shortly after her mother passed away in a car crash. She works in the pharmacy and was looking for herbs in the mountains as the meteorite hit the earth. Being confused, she was lost for several days. After following a humming sound, that she thought was an old mining machine she encountered the angels. The angels protected her and escorted her to the village, the people freaked out at fist. They seemed to be scared by the divine creatures, but after being in contact with the angels they accepted them. Marie Jane is an idol for the people of Old Yarnam, she brought the angels here which protect the people from the danger of the outer world.
+
 # Ivory Forest
 ## Vhyll'Resh
 Vahja: Although the Vhyll'Resh are not the friendliest creatures, there are some friendly ones aswell. Vhaja is one of the rare friendly Vhyll'Resh. She knows the forest like no other and guides you through it if you're willing to help her out with her own Problems. Before Vhaja became a Vhyll'Resh she was a beautiful and nice lady who fell victim of a tragic love story. Having her as a friend could be quite helpfull.
 
 ## Yrr'Lyeh
 Quinn Wilson: Quinn Willson is the brother of Ivory Forests Antagonist. They don't like each other at all. Quinn Willson can be found in the city of Yrr'Lyeh. Although Yrr'Lyeh is primarly inhabited by the color and Vhidruxrr sometimes humans get lost and enter the city. He is in Yrr'Lyeh for a long time now which drove him crazy. He loves the sounds of the tortured souls and even likes to be tortured aswell. Most of the time he speaks in a not understandable wave of mumbling sillables but sometimes he's able to express words and complete sentences. In Yrr'Lyeh he'll be your point to go if you need anything that Yrr'Lyeh can offer. Even a little torture treatment.
+
+# Dunwich
+The Sullivan Family: A family of farmers, which settle in the great plains under a gigantic tree. Their ancestors were farmers long before the Beasts appeared. They reclaimed the farm after the meteorite struck and started their business once again in holding cattle, now in a slightly different manor. The family has two sons, the older one - Trevor - is meant to take over the farm, the younger one - Steve - wanted more. He yearned for his own farm, but since he is the younger one he will not take over the farm. He joined the Successors, hoping to find his place at the top of the society.
+
+Steve Sullivan: Steve joined the strange group of the Successors not long ago. Intentionally he planned to learn a few tricks and then return to the plains but he found more then just knownledge, he found a family. The ideas and motives of the Successors suddenly seemed so clear. The others want Steve to sever all family ties, it seems reasonable, but he still struggles to. In some parts of his mind he still misses them, so sometimes he sneaks away to meet with his mother to make sure they are alright. It is a dangerous land after all.
+ 
