@@ -12,7 +12,7 @@
 * [Data Structure]
   * [Map]
     * [Movement]
-    * [Tiles] 
+    * [Tiles](https://github.com/LittleBeasts/documentation/wiki/Tiles)
     * [Effect overlay]    
   * [Charakter]
     * [Protagonist]
