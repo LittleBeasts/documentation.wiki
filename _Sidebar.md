@@ -21,3 +21,5 @@
   * [Battles]
     * [Damage]
     * [Loot]
+    * [Attacks]
+    * [Taming]
