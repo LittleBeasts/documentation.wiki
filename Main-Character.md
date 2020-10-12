@@ -1,5 +1,5 @@
 * Student at Miskatonic University
-* What does he want?
-* What is his main goal?
-* Why does he want that?
-* Who is he? Backstory?
+* What do they want?
+* What is their main goal?
+* Why do they want that?
+* Who are they? Backstory?
