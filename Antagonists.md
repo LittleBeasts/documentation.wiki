@@ -10,3 +10,5 @@ The people of Innsmouth are a tight group which won't let anyone in, who has not
 # Arkham City
 Agent Strongarm has the control over the whole city since the FBI arrived in town. She is not only tough on crime, but also tough on her own people. So much so that the people under her grow restless. Since her arrival in town she has established a city wide curfew and anyone who doesn't follow her rules is harshly punished. Every day she ventures further down into the crater and no one know what she expects to find, but as time passes, she escalates more and terrifies the people of Arkham.
 
+# Dunwich
+The Successors are a strange volk, living around the old churuch of Dunwich, what most of the people do not know is what lies behind the surface. An ancient and once powerful being rules over the cult of crazy and successful farmers. It is planning to return to his former power, trying to become the most powerful being the world has ever seen. Using the Stardust to its advantage its power and influence grows constantly. 
