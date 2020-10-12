@@ -9,6 +9,7 @@
   * [Beasts](https://github.com/LittleBeasts/documentation/wiki/Beasts)
   * [Antagonists](https://github.com/LittleBeasts/documentation/wiki/Antagonists)
   * [NPCs](https://github.com/LittleBeasts/documentation/wiki/NPCs)
+  * [Main character](https://github.com/LittleBeasts/documentation/wiki/Main-Character)
 * [Data Structure]
   * [Map]
     * [Movement]
