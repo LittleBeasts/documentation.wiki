@@ -13,7 +13,7 @@ Mr. Paulsen: Mr. Paulsen knows what students look for in their research, he can 
 ## Marshlands
 The Hag: This old lady resides in the middle of the Marshlands right at the Miskatonic River. She keeps to her self and noone really knows, why she lives in this remote location, but everyone reckons it has it's reasons and leaves her alone.
 ## Innsmouth
-The Busdriver: He operates the bus which goes between Arkham and Innsmouth, he is a quiet fellow, but when he talks you should better listen to what he is saying.
+The Busdriver: He operates the bus which goes between Arkham and Innsmouth, he is a quiet fellow, but when he talks you should better listen to what he is saying. <br>
 Carl the Innkeeper: The Innsmouth Inn is one of the only hub for tourists who come to Innsmouth to breath the fresh sea winds. The owner of the inn is Carl, he is a hearty person who has always an uplifting anecdote on his lips and knows how to listen to the folks who come to his bar.
 ## The Lighthouse
 At the lighthouse lives a particular women, a reporter as they say, but why she moved into the old lighthouse is hard to tell. But people say that she is writing on her first novell and wants to get inspired by the constant sound of the waves pounding against the coastline.
