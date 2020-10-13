@@ -25,3 +25,4 @@
     * [Attacks]
     * [Taming]
 * [Project Roles](https://github.com/LittleBeasts/documentation/wiki/Team-roles)
+* [SRS](https://github.com/LittleBeasts/documentation/blob/master/srs.md)
