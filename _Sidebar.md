@@ -24,4 +24,4 @@
     * [Loot]
     * [Attacks]
     * [Taming]
-* [Project Roles] (https://github.com/LittleBeasts/documentation/wiki/Team-roles)
+* [Project Roles](https://github.com/LittleBeasts/documentation/wiki/Team-roles)
