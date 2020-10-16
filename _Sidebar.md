@@ -14,7 +14,7 @@
   * [Map]
     * [Movement](https://github.com/LittleBeasts/documentation/wiki/Movement)
     * [Tiles](https://github.com/LittleBeasts/documentation/wiki/Tiles)
-    * [Effect overlay]    
+    * [Effect overlay](https://github.com/LittleBeasts/documentation/wiki/Effect-overlay)   
   * [Charakter]
     * [Protagonist]
     * [littleBeasts]
