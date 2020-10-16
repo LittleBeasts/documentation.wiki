@@ -8,6 +8,7 @@ class Movement:
     self.speed = speed
     self.position = aPosition #[x,y]
     self.size = aSize #[width,height]
+    self.steps = [0,0,0,0,0] #[#up,#down,#left,#right,#stand]
 
   def loadSprites(self, aAnimation) # perhaps load from a folder
     for i in range(len(aAnimation)):
@@ -44,29 +45,16 @@ class Movement:
     self.direction = [0,0,0,0,1]
     self.resetSteps()
 
-  def draw(self): #method is called in the draw loop
+  def draw(self, aOffset): #method is called in the draw loop
 #reset counter for drawloop
-    if self.stepsUp == 60:
-      self.stepsUp = 0
-    if self.stepsDown == 60:
-      self.stepsDown = 0
-    if self.stepsLeft == 60:
-      self.stepsLeft = 0
-    if self.stepsRight == 60:
-      self.stepsRight = 0
-    if self.stand== 60:
-      self.stand= 0
+    for i in self.steps:
+      if self.steps[i] == 60:
+        self.steps[i] = 0
 
 #animations for each direction
-    if self.dircetion[0]:
-      screen.blit(aAnimation[0][self.stepsUp]//5], (self.position[0],self.position[1])
-    if self.dircetion[1]:
-      screen.blit(aAnimation[1][self.stepsDown]//5], (self.position[0],self.position[1])
-    if self.dircetion[2]:
-      screen.blit(aAnimation[2][self.stepsLeft]//5], (self.position[0],self.position[1])
-    if self.dircetion[3]:
-      screen.blit(aAnimation[3][self.stepsRight]//5], (self.position[0],self.position[1])
-    if self.dircetion[4]:
-      screen.blit(aAnimation[4][self.stand]//5], (self.position[0],self.position[1])
+    for x in range(len(self.direction))
+    if self.direction[x]==1:
+      screen.blit(aAnimation[x][self.steps[x]//5], (self.position[0]-aOffset[0],self.position[1]-aOffset[1])
+   
 
 ```
