@@ -11,7 +11,7 @@
   * [NPCs](https://github.com/LittleBeasts/documentation/wiki/NPCs)
   * [Main character](https://github.com/LittleBeasts/documentation/wiki/Main-Character)
 * [Data Structure]
-  * [Map]
+  * [Map](https://github.com/LittleBeasts/documentation/wiki/Map)
     * [Movement](https://github.com/LittleBeasts/documentation/wiki/Movement)
     * [Tiles](https://github.com/LittleBeasts/documentation/wiki/Tiles)
     * [Effect overlay](https://github.com/LittleBeasts/documentation/wiki/Effect-overlay)   
