@@ -9,7 +9,7 @@ class Movement:
     self.position = aPosition #[x,y]
     self.size = aSize #[width,height]
 
-  def loadSprites(self, aAnimation) # perhaps load from a JSON
+  def loadSprites(self, aAnimation) # perhaps load from a folder
     for i in range(len(aAnimation)):
       for j in range(len(aAnimation[i])):
         self.animation[i][j] = pygame.image.load(aAnimation[i][j]) #load sprites into array for animation
