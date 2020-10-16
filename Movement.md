@@ -1,6 +1,7 @@
 Movement class should manage the possibilities, where a character can move and handle all animations regarding the character model
 
-```pythonimport pygame
+```python
+import pygame
 
 class Movement:
     def __init__(self, aDirection, aAnimation, speed, aPosition, aSize, screen):
