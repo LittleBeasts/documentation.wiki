@@ -6,3 +6,4 @@
 **Type** - Enum value that determines the Type of the attack  
 **Animation** - Graphical Element, the attack animation  
 **Critical chance** - Integer value that determines the chance to be a critical hit  
+**Level** - Integer value, shows the level of the attack  
