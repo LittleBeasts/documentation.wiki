@@ -1,4 +1,4 @@
-Movement class should manage the possibilities, where a charakter can move.
+Movement class should manage the possibilities, where a character can move and handle all animations regarding the character model
 
 ```python
 class Movement:
@@ -9,7 +9,7 @@ class Movement:
     self.position = aPosition #[x,y]
     self.size = aSize #[width,height]
 
-  def loadSprites(self, aAnimation)
+  def loadSprites(self, aAnimation) # perhaps load from a JSON
     for i in range(len(aAnimation)):
       for j in range(len(aAnimation[i])):
         self.animation[i][j] = pygame.image.load(aAnimation[i][j]) #load sprites into array for animation
