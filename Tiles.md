@@ -33,7 +33,7 @@ class Tile:
   def __init__(self, passable, moveSpeed, sprite, zIndex, aPosition)
     self.passable = passable #boolean
     self.moveSpeed = moveSpeed #int
-    self.sprite = sprite #String (location of sprite)
+    self.sprite = pygame.image.load(sprite) #String (location of sprite)
     self.zIndex = zIndex #position on z axis
     self.position = aPosition #(x,y)-position
 
