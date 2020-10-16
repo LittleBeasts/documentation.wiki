@@ -36,6 +36,9 @@ class Tile:
     self.sprite = pygame.image.load(sprite) #String (location of sprite)
     self.zIndex = zIndex #position on z axis
     self.position = aPosition #(x,y)-position
+  
+  def draw(self, aOffset)
+    screen.blit(self.sprite, (self.position[0]-aOffset[0], self.position[1]-aOffset[1])
 
 ```
 
