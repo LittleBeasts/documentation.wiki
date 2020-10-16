@@ -28,4 +28,14 @@ Dimension: The dimension should fit into a full HD grid. So dimensions could be:
 **x,y-location** (int, int): location on the screen, or map
 
 
+```python
+class Tile:
+  def __init__(self, passable, moveSpeed, sprite, zIndex, aPosition)
+    self.passable = passable #boolean
+    self.moveSpeed = moveSpeed #int
+    self.sprite = sprite #String (location of sprite)
+    self.zIndex = zIndex #position on z axis
+    self.position = aPosition #(x,y)-position
+
+```
 
