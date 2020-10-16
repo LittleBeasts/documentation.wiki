@@ -24,5 +24,7 @@
     * [Loot]
     * [Attacks](https://github.com/LittleBeasts/documentation/wiki/Attacks)
     * [Taming]
+    * [Type]
+    * [Nature]
 * [Project Roles](https://github.com/LittleBeasts/documentation/wiki/Team-roles)
 * [SRS](https://github.com/LittleBeasts/documentation/blob/master/srs.md)
