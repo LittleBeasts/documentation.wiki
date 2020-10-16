@@ -17,7 +17,7 @@
     * [Effect overlay](https://github.com/LittleBeasts/documentation/wiki/Effect-overlay)   
   * [Charakter]
     * [Protagonist]
-    * [littleBeasts]
+    * [littleBeasts](https://github.com/LittleBeasts/documentation/wiki/littleBeasts)
     * [NPCs]
   * [Battles]
     * [Damage]
