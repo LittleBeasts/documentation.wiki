@@ -12,7 +12,7 @@ class Movement:
   def loadSprites(self, aAnimation)
     for i in range(len(aAnimation)):
       for j in range(len(aAnimation[i])):
-        self.animation[i][j] = pygame.image.load(aAnimation[i][j])
+        self.animation[i][j] = pygame.image.load(aAnimation[i][j]) #load sprites into array for animation
 
   def move(self, aDirection)
     #key input sets aDirection
