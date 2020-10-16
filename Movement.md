@@ -4,10 +4,16 @@ Movement class should manage the possibilities, where a charakter can move.
 class Movement:
   def __init__ (self, aDirection, aAnimation, speed, aPosition, aSize):
     self.direction = aDirection #[up,down,left,right,stand]
-    self.animation = aAnimation #location of 12 animation sprites [[up],[down],[left],[right],[stand]]
+    loadSprites(aAnimation)
     self.speed = speed
     self.position = aPosition #[x,y]
     self.size = aSize #[width,height]
+
+  def loadSprites(self, aAnimation)
+    for i in range(len(aAnimation)):
+      for j in range(len(aAnimation[i])):
+        self.animation[i][j] = pygame.image.load(aAnimation[i][j])
+
   def move(self, aDirection)
     #key input sets aDirection
     if aDirection[0]: #top
