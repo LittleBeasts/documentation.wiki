@@ -12,7 +12,7 @@
   * [Main character](https://github.com/LittleBeasts/documentation/wiki/Main-Character)
 * [Data Structure]
   * [Map]
-    * [Movement]
+    * [Movement](https://github.com/LittleBeasts/documentation/wiki/Movement)
     * [Tiles](https://github.com/LittleBeasts/documentation/wiki/Tiles)
     * [Effect overlay]    
   * [Charakter]
