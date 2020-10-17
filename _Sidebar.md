@@ -18,7 +18,7 @@
   * [Charakter]
     * [Protagonist](https://github.com/LittleBeasts/documentation/wiki/Protagonist)
     * [littleBeasts](https://github.com/LittleBeasts/documentation/wiki/littleBeasts)
-    * [NPCs]
+    * [NPCs](https://github.com/LittleBeasts/documentation/wiki/NPC)
   * [Battles]
     * [Damage]
     * [Loot]
