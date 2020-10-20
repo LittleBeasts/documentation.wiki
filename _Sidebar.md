@@ -20,7 +20,7 @@
     * [littleBeasts](https://github.com/LittleBeasts/documentation/wiki/littleBeasts)
     * [NPCs](https://github.com/LittleBeasts/documentation/wiki/NPC)
   * [Battles]
-    * [Damage]
+    * [Damage](https://github.com/LittleBeasts/documentation/wiki/Damage)
     * [Loot]
     * [Attacks](https://github.com/LittleBeasts/documentation/wiki/Attacks)
     * [Taming]
