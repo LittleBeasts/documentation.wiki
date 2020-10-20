@@ -21,3 +21,6 @@ The Loottable could look something like this:
     }
 }
 ```
+The looting algorithm would generate several different random numbers, to determine what items can be found inside the container the player is currently looking at:
+1. Category
+2. Item
