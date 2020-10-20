@@ -2,8 +2,17 @@
 
 **Attackers**: two different figures involved in the attack
 
-**Level**: damage level ( e.g. is given as a parameter on initilization of damage object)
+**attack**: [see description](https://github.com/LittleBeasts/documentation/wiki/Attacks) 
 
-**Amount**: randomly calculated damage amount, upper limit of damage amount is defined by the property level.
+**Damage amount**: first the damage amount is set to the base damage amount, given by the attack.
 
-Damage Object should in a way return this randomly generated damage amount, so the health of the attacked figur can accordingly be modified 
+**Strength**: attacker-related property (can be gained from object references of the attackers), increases the damage amount.
+
+**Resistence**:  attacker-related property (can be gained from object references of the attackers), decreases the damage amount.
+
+**Accuracy**: attack-related property, high accuracy increases the damage amount.
+
+**Critical Chance**: attack-related property, gets multiplied with a random number. If result is above a certain threshold, damage amount increases heavily.
+
+
+After damage amount has been calculated, the health points of the attacked figur get decreased by the value of damage amount.
