@@ -19,9 +19,9 @@
     * [Protagonist](https://github.com/LittleBeasts/documentation/wiki/Protagonist)
     * [littleBeasts](https://github.com/LittleBeasts/documentation/wiki/littleBeasts)
     * [NPCs](https://github.com/LittleBeasts/documentation/wiki/NPC)
-  * [Battles]
+  * [Calculation Engine]
     * [Damage](https://github.com/LittleBeasts/documentation/wiki/Damage)
-    * [Loot]
+    * [Looting](https://github.com/LittleBeasts/documentation/wiki/Looting)
     * [Attacks](https://github.com/LittleBeasts/documentation/wiki/Attacks)
     * [Taming]
     * [Type]
