@@ -34,5 +34,6 @@ The Loottable could look something like this:
 The looting algorithm would generate several different random numbers, to determine what items can be found inside the container the player is currently looking at:
 1. How many items can be found
 2. Category
-3. Item <br>
+3. Item 
+
 The Category and Item gets rerolled for the number of items which can be found inside the container.
