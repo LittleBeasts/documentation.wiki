@@ -6,4 +6,4 @@
 
 **Amount**: randomly calculated damage amount, upper limit of damage amount is defined by the property level.
 
-damage Object should in a way return this randomly generated damage amount, so the health of the attacked figur can accordingly be modified 
+Damage Object should in a way return this randomly generated damage amount, so the health of the attacked figur can accordingly be modified 
