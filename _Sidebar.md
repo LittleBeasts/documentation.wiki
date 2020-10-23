@@ -15,7 +15,7 @@
     * [Movement](https://github.com/LittleBeasts/documentation/wiki/Movement)
     * [Tiles](https://github.com/LittleBeasts/documentation/wiki/Tiles)
     * [Effect overlay](https://github.com/LittleBeasts/documentation/wiki/Effect-overlay)   
-  * [Charakter](https://github.com/LittleBeasts/documentation/wiki/Charakter)
+  * [Character](https://github.com/LittleBeasts/documentation/wiki/Charakter)
     * [Protagonist](https://github.com/LittleBeasts/documentation/wiki/Protagonist)
     * [littleBeasts](https://github.com/LittleBeasts/documentation/wiki/littleBeasts)
     * [NPCs](https://github.com/LittleBeasts/documentation/wiki/NPC)
