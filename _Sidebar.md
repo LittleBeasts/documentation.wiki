@@ -18,7 +18,7 @@
   * [Character](https://github.com/LittleBeasts/documentation/blob/master/character.md)
     * [Protagonist](https://github.com/LittleBeasts/documentation/blob/master/protagonist.md)
     * [littleBeasts](https://github.com/LittleBeasts/documentation/blob/master/littleBeasts.md)
-    * [NPCs](https://github.com/LittleBeasts/documentation/blob/master/NPCs%20-%20Copy.md)
+    * [NPCs Properties](https://github.com/LittleBeasts/documentation/blob/master/NPCs_properties.md)
   * [Calculation Engine]
     * [Damage](https://github.com/LittleBeasts/documentation/blob/master/damage.md)
     * [Looting](https://github.com/LittleBeasts/documentation/blob/master/looting.md)
