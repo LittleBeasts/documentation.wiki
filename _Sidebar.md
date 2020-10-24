@@ -1,4 +1,4 @@
-* [Basic Concepts](https://github.com/LittleBeasts/documentation/wiki/Basic-Concepts)
+* [Basic Concepts](https://github.com/LittleBeasts/documentation/wiki/basic_concepts.md)
   * [The World](https://github.com/LittleBeasts/documentation/wiki/The-World-of-littleBeasts)
     * [Arhkam City](https://github.com/LittleBeasts/documentation/wiki/Arkham-City)
     * [Ivory Forest](https://github.com/LittleBeasts/documentation/wiki/Ivory-Forest)
