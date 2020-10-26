@@ -25,7 +25,7 @@
     * [Attacks](https://github.com/LittleBeasts/documentation/blob/master/attacks.md)
     * [Taming](https://github.com/LittleBeasts/documentation/blob/master/taming.md)
     * [Type]
-    * [Nature]
+    * [Nature](https://github.com/LittleBeasts/documentation/blob/master/nature.md)
   * [Story Progress](https://github.com/LittleBeasts/documentation/blob/master/storyprogress.md)
     * [Dialog Tree](https://github.com/LittleBeasts/documentation/blob/master/dialogtree.md)
 * [Project Roles](https://github.com/LittleBeasts/documentation/blob/master/project_roles.md)
