@@ -1,5 +1,5 @@
 * [Basic Concepts](https://github.com/LittleBeasts/documentation/blob/master/basic_concepts.md)
-  * [The World](https://github.com/LittleBeasts/documentation/blob/master/the_world.md)
+  * [The World](https://github.com/LittleBeasts/documentation/blob/master/theworld/the_world.md)
     * [Arhkam City](https://github.com/LittleBeasts/documentation/blob/master/arhkam_City.md)
     * [Ivory Forest](https://github.com/LittleBeasts/documentation/blob/master/ivory_Forest.md)
     * [Dunwich](https://github.com/LittleBeasts/documentation/blob/master/dunwich.md)
