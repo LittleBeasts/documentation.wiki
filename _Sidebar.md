@@ -26,6 +26,8 @@
     * [Taming]
     * [Type]
     * [Nature]
+  * [Story Progress]
+    *[Dialog Tree]
 * [Project Roles](https://github.com/LittleBeasts/documentation/blob/master/project_roles.md)
 * [SRS](https://github.com/LittleBeasts/documentation/blob/master/srs.md)
 * [Software Architecture](https://github.com/LittleBeasts/documentation/blob/master/software_architecture.md)
