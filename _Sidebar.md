@@ -23,7 +23,7 @@
     * [Damage](https://github.com/LittleBeasts/documentation/blob/master/damage.md)
     * [Looting](https://github.com/LittleBeasts/documentation/blob/master/looting.md)
     * [Attacks](https://github.com/LittleBeasts/documentation/blob/master/attacks.md)
-    * [Taming]
+    * [Taming](https://github.com/LittleBeasts/documentation/blob/master/taming.md)
     * [Type]
     * [Nature]
   * [Story Progress](https://github.com/LittleBeasts/documentation/blob/master/storyprogress.md)
