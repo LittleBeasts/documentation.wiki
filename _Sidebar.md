@@ -24,7 +24,7 @@
     * [Looting](https://github.com/LittleBeasts/documentation/blob/master/looting.md)
     * [Attacks](https://github.com/LittleBeasts/documentation/blob/master/attacks.md)
     * [Taming](https://github.com/LittleBeasts/documentation/blob/master/taming.md)
-    * [Type]
+    * [Type](https://github.com/LittleBeasts/documentation/blob/master/type.md)
     * [Nature](https://github.com/LittleBeasts/documentation/blob/master/nature.md)
   * [Story Progress](https://github.com/LittleBeasts/documentation/blob/master/storyprogress.md)
     * [Dialog Tree](https://github.com/LittleBeasts/documentation/blob/master/dialogtree.md)
