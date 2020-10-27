@@ -1,4 +1,4 @@
 Welcome to the littleBeasts wiki!
 
 # Our Use Cases:
-![](https://github.com/LittleBeasts/documentation/blob/master/use_cases.png)
+![](https://raw.githubusercontent.com/LittleBeasts/documentation/master/useCases/diagrams/use_cases.png)
