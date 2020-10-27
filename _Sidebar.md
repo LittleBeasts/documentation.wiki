@@ -32,3 +32,6 @@
 * [Project Roles](https://github.com/LittleBeasts/documentation/blob/master/project_roles.md)
 * [SRS](https://github.com/LittleBeasts/documentation/blob/master/srs.md)
 * [Software Architecture](https://github.com/LittleBeasts/documentation/blob/master/software_architecture.md)
+* [Use Cases]
+  * [Attack](https://github.com/LittleBeasts/documentation/blob/master/useCases/useCaseAttack.md)
+  * [Catching](https://github.com/LittleBeasts/documentation/blob/master/useCases/useCaseCatch.md)
