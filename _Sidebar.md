@@ -21,7 +21,7 @@
     * [NPCs Properties](https://github.com/LittleBeasts/documentation/blob/master/datastructure/character/NPCs_properties.md)
   * [Inventory](https://github.com/LittleBeasts/documentation/blob/master/datastructure/inventory/inventory.md)
     * [Item](https://github.com/LittleBeasts/documentation/blob/master/datastructure/inventory/item.md)
-    * [Looting](https://github.com/LittleBeasts/documentation/blob/master/datastructure/calculationengine/looting.md)    
+    * [Looting](https://github.com/LittleBeasts/documentation/blob/master/datastructure/inventory/looting.md)    
   * [Calculation Engine](https://github.com/LittleBeasts/documentation/blob/master/datastructure/calculationengine/calculation_engine.md)
     * [Damage](https://github.com/LittleBeasts/documentation/blob/master/datastructure/calculationengine/damage.md)
     * [Attacks](https://github.com/LittleBeasts/documentation/blob/master/datastructure/calculationengine/attacks.md)
