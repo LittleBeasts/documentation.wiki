@@ -1,4 +1,6 @@
 * [Basic Concepts](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/basic_concepts.md)
+  * [Storyboards](https://github.com/LittleBeasts/documentation/tree/master/basicconcepts/Storyboards)
+    * [Storyboard 1](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/Storyboards/Storyboard_1.md)
   * [The World](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/the_world.md)
     * [Arhkam City](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/arhkam_City.md)
     * [Ivory Forest](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/ivory_Forest.md)
