@@ -7,7 +7,7 @@
     * [Dunwich](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/dunwich.md)
     * [The Marshlands](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/TheMarshlands.md)
     * [Miscatonik Mountains](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/miscatonik_Mountains.md)
-  * [Sketches]
+  * [Sketches](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/sketches.md)
     * [Arhkam City](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/arkhamSketches/arkhamSketch.md)
       * [Flea Market](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/arkhamSketches/FleaMarket/FleaMarketSketch.md)
       * [Industrial/Residential Area](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/arkhamSketches/IndResArea/IndResAreaSketch.md)
