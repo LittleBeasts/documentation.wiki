@@ -13,7 +13,6 @@
       * [Industrial/Residential Area](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/arkhamSketches/IndResArea/IndResAreaSketch.md)
       * [Crater](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/arkhamSketches/Crater/CraterSketch.md)
       * [New Campus](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/theworld/arkhamSketches/NewCampus/NewCampusSketch.md)
-
   * [Battle System](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/battle_System.md)
   * [Beasts](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/beasts.md)
   * [Antagonists](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/antagonists.md)
