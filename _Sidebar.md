@@ -18,6 +18,7 @@
   * [Antagonists](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/antagonists.md)
   * [NPCs](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/NPCs.md)
   * [Main character](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/main_character.md)
+  * [Item list](https://github.com/LittleBeasts/documentation/blob/master/basicconcepts/itemList.md)
 * [Data Structure](https://github.com/LittleBeasts/documentation/blob/master/datastructure/data_structure.md)  
   * [Map](https://github.com/LittleBeasts/documentation/blob/master/datastructure/map/map.md)
     * [Movement](https://github.com/LittleBeasts/documentation/blob/master/datastructure/map/movement.md)
